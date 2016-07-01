@@ -19,11 +19,9 @@ Contribute
   6.2 Edit the contents to fit your translation, but don't change the %XXXX% words and the identifiers.  
   6.3 Looking at another language might be a good example!  
 
-![Screenshot](http://i.imgur.com/UWd066Q.png)
+![Screenshot](http://i.imgur.com/UWd066Q.png)  
 7. Scroll to the bottom, enter a description and propose your file  
-![Screenshot](http://i.imgur.com/aJnJO9N.png)
-
+![Screenshot](http://i.imgur.com/aJnJO9N.png)  
 8. Create your pull request and wait for an admin to review it  
-![Screenshot](http://i.imgur.com/Yl5oDa4.png)
-
+![Screenshot](http://i.imgur.com/Yl5oDa4.png)  
 9. Thats it, now you have to wait for me to verify and once done you can enter it into your LoginSecurity config!
