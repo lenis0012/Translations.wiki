@@ -1,6 +1,3 @@
-Contribute
-==========
-
 1. Create an account on github.com
 
 2. Make sure you are logged in and your email is verified
