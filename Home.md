@@ -15,7 +15,7 @@ Contribute
 ![Screenshot](http://i.imgur.com/t0xriax.png)
 
 6. Enter the file name and paste the contents of the en_us file in.  
-  6.1 The name should be based off [[https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx|Microsoft's Language List}} and end with .json  
+  6.1 The name should be based off [Microsoft's Language List](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) and end with .json  
   6.2 Edit the contents to fit your translation, but don't change the %XXXX% words and the identifiers.  
   6.3 Looking at another language might be a good example!  
 
