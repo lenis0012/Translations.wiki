@@ -20,7 +20,6 @@ Contribute
   6.3 Looking at another language might be a good example!  
 
 ![Screenshot](http://i.imgur.com/UWd066Q.png)
-
 7. Scroll to the bottom, enter a description and propose your file  
 ![Screenshot](http://i.imgur.com/aJnJO9N.png)
 
