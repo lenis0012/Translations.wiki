@@ -9,21 +9,21 @@ Contribute
 ![Screenshot](http://i.imgur.com/YjXfO0F.png)
 
 4. Copy the contents of the file  
-![Screenshot]http://i.imgur.com/DOPQ80Z.png)
+![Screenshot](http://i.imgur.com/DOPQ80Z.png)
 
 5. Go back to the main page and create a new file  
-![Screenshot]http://i.imgur.com/t0xriax.png)
+![Screenshot](http://i.imgur.com/t0xriax.png)
 
 6. Enter the file name and paste the contents of the en_us file in.  
   6.1 The name should be based off [[https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx|Microsoft's Language List}} and end with .json  
   6.2 Edit the contents to fit your translation, but don't change the %XXXX% words and the identifiers.  
   6.3 Looking at another language might be a good example!  
-![Screenshot]http://i.imgur.com/UWd066Q.png)
+![Screenshot](http://i.imgur.com/UWd066Q.png)
 
 7. Scroll to the bottom, enter a description and propose your file  
-![Screenshot]http://i.imgur.com/aJnJO9N.png)
+![Screenshot](http://i.imgur.com/aJnJO9N.png)
 
 8. Create your pull request and wait for an admin to review it  
-![Screenshot]http://i.imgur.com/Yl5oDa4.png)
+![Screenshot](http://i.imgur.com/Yl5oDa4.png)
 
 9. Thats it, now you have to wait for me to verify and once done you can enter it into your LoginSecurity config!
