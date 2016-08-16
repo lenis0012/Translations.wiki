@@ -22,4 +22,4 @@
 ![Screenshot](http://i.imgur.com/aJnJO9N.png)  
 8. Create your pull request and wait for an admin to review it  
 ![Screenshot](http://i.imgur.com/Yl5oDa4.png)  
-9. Thats it, now you have to wait for me to verify and once done you can enter it into your LoginSecurity config!
+9. Thats it, now you have to wait for a contributor to accept your request. Once accepted you will be able to select it in your LoginSecurity config!
