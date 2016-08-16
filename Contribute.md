@@ -1,3 +1,4 @@
+# ENSURE YOUR LANGUAGE ISN'T LISTED [HERE](https://github.com/lenis0012/Translations/blob/master/README.md) FIRST!
 1. Create an account on github.com
 
 2. Make sure you are logged in and your email is verified
