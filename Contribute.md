@@ -1,5 +1,5 @@
 # ENSURE YOUR LANGUAGE ISN'T LISTED [HERE](https://github.com/lenis0012/Translations/blob/master/README.md) FIRST!
-## If you want to update existing translations, visit [the homepage](https://github.com/lenis0012/Translations)
+## If you want to update existing translations, visit [the homepage](https://github.com/lenis0012/Translations#i-want-to-update-outdated-translations)
 1. Create an account on github.com
 
 2. Make sure you are logged in and your email is verified
